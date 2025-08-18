@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi there 👋 I'm Jane
 
 <!--
 **janechege095-droid/janechege095-droid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +14,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+ 👩🏽‍💻 Currently learning programming <br>
+ 🥇 Studying at [IYF Weekend Academy](https://iyfkenya.org/) <br>
+ 📫You can currently reach me via Email janechege095@gmail.com 
